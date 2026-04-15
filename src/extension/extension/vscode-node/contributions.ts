@@ -106,6 +106,9 @@ export const vscodeNodeContributions: IExtensionContributionFactory[] = [
  * Anything that contributes a copilot chat feature that doesn't need
  * to run when chat is not enabled should be added here.
 */
+// --- AIKOS AI Integration ---
+import { AikosContribution } from "../../aikos/aikosContribution";
+
 export const vscodeNodeChatContributions: IExtensionContributionFactory[] = [
 	asContributionFactory(ConfigurationMigrationContribution),
 	asContributionFactory(RequestLogTree),
@@ -125,4 +128,6 @@ export const vscodeNodeChatContributions: IExtensionContributionFactory[] = [
 	newWorkspaceContribution,
 	asContributionFactory(OTelChatDebugLogProviderContribution),
 	asContributionFactory(ChatDebugFileLoggerContribution),
+	// AIKOS AI — Knowledge OS integration
+	asContributionFactory(AikosContribution),
 ];

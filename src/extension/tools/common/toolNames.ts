@@ -71,6 +71,20 @@ export enum ToolName {
 	ToolSearch = 'tool_search',
 	ResolveMemoryFileUri = 'resolve_memory_file_uri',
 	ExecutionSubagent = 'execution_subagent',
+
+	// AIKOS AI — Knowledge OS tools
+	AikosSearchKnowledge    = 'copilot_aikos_searchKnowledge',
+	AikosAskKnowledge       = 'copilot_aikos_askKnowledge',
+	AikosSubmitTask         = 'copilot_aikos_submitTask',
+	AikosGetTaskStatus      = 'copilot_aikos_getTaskStatus',
+	AikosGetApprovals       = 'copilot_aikos_getApprovals',
+	AikosListCollections    = 'copilot_aikos_listCollections',
+	AikosQueryDatabase      = 'copilot_aikos_queryDatabase',
+	AikosGetMetrics         = 'copilot_aikos_getMetrics',
+	// AIKOS AI — Unity MCP Bridge (Plan-10)
+	AikosListUnitySessions  = 'copilot_aikos_listUnitySessions',
+	AikosGetUnitySchema     = 'copilot_aikos_getUnitySchema',
+	AikosInvokeUnity        = 'copilot_aikos_invokeUnity',
 }
 
 export enum ContributedToolName {
@@ -224,6 +238,19 @@ export const toolCategories: Record<ToolName, ToolCategory> = {
 	[ToolName.Memory]: ToolCategory.VSCodeInteraction,
 	[ToolName.ToolSearch]: ToolCategory.Core,
 	[ToolName.ResolveMemoryFileUri]: ToolCategory.Core,
+
+	// AIKOS tools
+	[ToolName.AikosSearchKnowledge]: ToolCategory.Core,
+	[ToolName.AikosAskKnowledge]: ToolCategory.Core,
+	[ToolName.AikosSubmitTask]: ToolCategory.Core,
+	[ToolName.AikosGetTaskStatus]: ToolCategory.Core,
+	[ToolName.AikosGetApprovals]: ToolCategory.Core,
+	[ToolName.AikosListCollections]: ToolCategory.Core,
+	[ToolName.AikosQueryDatabase]: ToolCategory.Core,
+	[ToolName.AikosGetMetrics]: ToolCategory.Core,
+	[ToolName.AikosListUnitySessions]: ToolCategory.Core,
+	[ToolName.AikosGetUnitySchema]: ToolCategory.Core,
+	[ToolName.AikosInvokeUnity]: ToolCategory.Core,
 } as const;
 
 

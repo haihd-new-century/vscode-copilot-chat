@@ -44,6 +44,7 @@ const baseNodeBuildOptions = {
 		'sqlite3',
 		'node-pty', // Required by @github/copilot
 		'@github/copilot',
+		'socket.io-client', // AIKOS — real-time approval WebSocket
 		...(isDev ? [] : ['dotenv', 'source-map-support'])
 	],
 	platform: 'node',
